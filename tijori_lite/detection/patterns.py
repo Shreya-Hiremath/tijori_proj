@@ -49,6 +49,39 @@ EMAIL = re.compile(
     r"(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}(?![A-Za-z0-9-])"
 )
 
+AWS_ACCESS_KEY = re.compile(
+    r"(?<![A-Za-z0-9])(?:AKIA|ASIA|AGPA|AIDA|AROA|ANPA|ANVA)[A-Z0-9]{16}(?![A-Za-z0-9])"
+)
+
+AWS_SECRET_KEY = re.compile(
+    r"(?<![A-Za-z0-9/+=])[A-Za-z0-9/+=]{40}(?![A-Za-z0-9/+=])"
+)
+
+GITHUB_TOKEN = re.compile(
+    r"(?<![A-Za-z0-9_])(?:gh[pousr]_[A-Za-z0-9]{36}"
+    r"|github_pat_[A-Za-z0-9_]{82})(?![A-Za-z0-9_])"
+)
+
+OPENAI_KEY = re.compile(
+    r"(?<![A-Za-z0-9_-])sk-(?!ant-)(?:proj-)?[A-Za-z0-9_-]{20,200}(?![A-Za-z0-9_-])"
+)
+
+ANTHROPIC_KEY = re.compile(
+    r"(?<![A-Za-z0-9_-])sk-ant-[A-Za-z0-9_-]{20,200}(?![A-Za-z0-9_-])"
+)
+
+JWT = re.compile(
+    r"(?<![A-Za-z0-9_-])(?<![A-Za-z0-9_-]\.)eyJ[A-Za-z0-9_-]*"
+    r"\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+"
+    r"(?![A-Za-z0-9_-])(?!\.[A-Za-z0-9_-])"
+)
+
+PEM_PRIVATE_KEY = re.compile(
+    r"-----BEGIN (?P<label>[A-Z0-9 ]*)PRIVATE KEY-----"
+    r"(?:.*?-----END (?P=label)PRIVATE KEY-----|.*)",
+    re.DOTALL,
+)
+
 PATTERNS: dict[str, re.Pattern[str]] = {
     "AADHAAR": AADHAAR,
     "PAN": PAN,
@@ -57,4 +90,11 @@ PATTERNS: dict[str, re.Pattern[str]] = {
     "UPI_ID": UPI_ID,
     "IN_MOBILE": IN_MOBILE,
     "EMAIL": EMAIL,
+    "AWS_ACCESS_KEY": AWS_ACCESS_KEY,
+    "AWS_SECRET_KEY": AWS_SECRET_KEY,
+    "GITHUB_TOKEN": GITHUB_TOKEN,
+    "OPENAI_KEY": OPENAI_KEY,
+    "ANTHROPIC_KEY": ANTHROPIC_KEY,
+    "JWT": JWT,
+    "PEM_PRIVATE_KEY": PEM_PRIVATE_KEY,
 }

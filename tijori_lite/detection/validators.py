@@ -7,6 +7,8 @@ log or embed the candidate value in any error.
 
 from __future__ import annotations
 
+import base64
+import json
 import re
 from collections.abc import Callable
 
@@ -182,6 +184,26 @@ def email_valid(s: str) -> bool:
     return not (local.startswith(".") or local.endswith(".") or ".." in local)
 
 
+def jwt_valid(s: str) -> bool:
+    """Validate a JWT whose header segment decodes to a JSON object."""
+    parts = s.split(".")
+    if len(parts) != 3:
+        return False
+    header, payload, signature = parts
+    if not header or not payload or not signature:
+        return False
+    if not header.startswith("eyJ"):
+        return False
+
+    try:
+        padded = header + "=" * (-len(header) % 4)
+        decoded = base64.urlsafe_b64decode(padded.encode("ascii"))
+        parsed = json.loads(decoded)
+    except Exception:
+        return False
+    return isinstance(parsed, dict)
+
+
 VALIDATORS: dict[str, Callable[[str], bool]] = {
     "AADHAAR": aadhaar_valid,
     "PAN": pan_valid,
@@ -190,4 +212,5 @@ VALIDATORS: dict[str, Callable[[str], bool]] = {
     "UPI_ID": upi_valid,
     "IN_MOBILE": in_mobile_valid,
     "EMAIL": email_valid,
+    "JWT": jwt_valid,
 }
