@@ -19,5 +19,11 @@ def test_build_detector_defaults_to_rules() -> None:
     assert isinstance(build_detector(), RuleDetector)
 
 
+def test_build_detector_returns_detector_protocol_instances() -> None:
+    assert isinstance(build_detector(), Detector)
+    assert isinstance(build_detector(False), Detector)
+    assert isinstance(build_detector(neural=False), Detector)
+
+
 def test_rule_detector_returns_no_findings_for_benign_text() -> None:
     assert RuleDetector().detect("sample text") == []
