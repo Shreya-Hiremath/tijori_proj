@@ -1,0 +1,286 @@
+{"labels": [{"end": 28, "entity_type": "AADHAAR", "start": 16}], "tags": ["plain"], "text": "Record contains 921446623693 for review."}
+{"labels": [{"end": 32, "entity_type": "AADHAAR", "start": 18}], "tags": ["hinglish"], "text": "yaar mera aadhaar 5735 2752 1440 hai, check karo."}
+{"labels": [{"end": 25, "entity_type": "AADHAAR", "start": 11}], "tags": ["json"], "text": "{\"value\": \"7405-4422-3927\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 43, "entity_type": "AADHAAR", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"677566736519\"}\n```"}
+{"labels": [{"end": 30, "entity_type": "AADHAAR", "start": 16}], "tags": ["plain"], "text": "Record contains 6733 7541 4531 for review."}
+{"labels": [{"end": 32, "entity_type": "AADHAAR", "start": 18}], "tags": ["hinglish"], "text": "yaar mera aadhaar 2399-7465-6374 hai, check karo."}
+{"labels": [{"end": 23, "entity_type": "AADHAAR", "start": 11}], "tags": ["json"], "text": "{\"value\": \"469192144473\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 45, "entity_type": "AADHAAR", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"5430 8038 6693\"}\n```"}
+{"labels": [{"end": 30, "entity_type": "AADHAAR", "start": 16}], "tags": ["plain"], "text": "Record contains 5350-3843-9159 for review."}
+{"labels": [{"end": 30, "entity_type": "AADHAAR", "start": 18}], "tags": ["hinglish"], "text": "yaar mera aadhaar 945654410962 hai, check karo."}
+{"labels": [{"end": 25, "entity_type": "AADHAAR", "start": 11}], "tags": ["json"], "text": "{\"value\": \"6612 6985 7132\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 45, "entity_type": "AADHAAR", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"5031-0085-4004\"}\n```"}
+{"labels": [{"end": 28, "entity_type": "AADHAAR", "start": 16}], "tags": ["plain"], "text": "Record contains 493797330526 for review."}
+{"labels": [{"end": 32, "entity_type": "AADHAAR", "start": 18}], "tags": ["hinglish"], "text": "yaar mera aadhaar 7912 9996 7406 hai, check karo."}
+{"labels": [{"end": 25, "entity_type": "AADHAAR", "start": 11}], "tags": ["json"], "text": "{\"value\": \"2394-8739-4523\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 26, "entity_type": "PAN", "start": 16}], "tags": ["plain"], "text": "Record contains jeucq6771w for review."}
+{"labels": [{"end": 24, "entity_type": "PAN", "start": 14}], "tags": ["hinglish"], "text": "yaar mera pan KWSTE2149Q hai, check karo."}
+{"labels": [{"end": 21, "entity_type": "PAN", "start": 11}], "tags": ["json"], "text": "{\"value\": \"CSEAU7663Z\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 41, "entity_type": "PAN", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"KJTFC3789L\"}\n```"}
+{"labels": [{"end": 26, "entity_type": "PAN", "start": 16}], "tags": ["plain"], "text": "Record contains cwihm0098e for review."}
+{"labels": [{"end": 24, "entity_type": "PAN", "start": 14}], "tags": ["hinglish"], "text": "yaar mera pan TGLGZ5810R hai, check karo."}
+{"labels": [{"end": 21, "entity_type": "PAN", "start": 11}], "tags": ["json"], "text": "{\"value\": \"TAFPR7251D\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 41, "entity_type": "PAN", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"UESLB7496Z\"}\n```"}
+{"labels": [{"end": 26, "entity_type": "PAN", "start": 16}], "tags": ["plain"], "text": "Record contains aouth1262k for review."}
+{"labels": [{"end": 24, "entity_type": "PAN", "start": 14}], "tags": ["hinglish"], "text": "yaar mera pan DVEKH3425V hai, check karo."}
+{"labels": [{"end": 21, "entity_type": "PAN", "start": 11}], "tags": ["json"], "text": "{\"value\": \"PDTJN4357J\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 41, "entity_type": "PAN", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"QQHTX3413F\"}\n```"}
+{"labels": [{"end": 26, "entity_type": "PAN", "start": 16}], "tags": ["plain"], "text": "Record contains twijb2012b for review."}
+{"labels": [{"end": 24, "entity_type": "PAN", "start": 14}], "tags": ["hinglish"], "text": "yaar mera pan SWQHM6454F hai, check karo."}
+{"labels": [{"end": 21, "entity_type": "PAN", "start": 11}], "tags": ["json"], "text": "{\"value\": \"XMWGW4613Q\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 31, "entity_type": "GSTIN", "start": 16}], "tags": ["plain"], "text": "Record contains 09QPAPB3190YCZG for review."}
+{"labels": [{"end": 31, "entity_type": "GSTIN", "start": 16}], "tags": ["hinglish"], "text": "yaar mera gstin 22FOBCU0208NPZ0 hai, check karo."}
+{"labels": [{"end": 26, "entity_type": "GSTIN", "start": 11}], "tags": ["json"], "text": "{\"value\": \"38PLSCM4505N6ZL\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 46, "entity_type": "GSTIN", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"10AMBTC9542AAZG\"}\n```"}
+{"labels": [{"end": 31, "entity_type": "GSTIN", "start": 16}], "tags": ["plain"], "text": "Record contains 09VZHCZ7544QPZK for review."}
+{"labels": [{"end": 31, "entity_type": "GSTIN", "start": 16}], "tags": ["hinglish"], "text": "yaar mera gstin 15KOQBB0288RLZC hai, check karo."}
+{"labels": [{"end": 26, "entity_type": "GSTIN", "start": 11}], "tags": ["json"], "text": "{\"value\": \"31MDSHV9925F6ZZ\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 46, "entity_type": "GSTIN", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"29FFBBI4345X7Z3\"}\n```"}
+{"labels": [{"end": 31, "entity_type": "GSTIN", "start": 16}], "tags": ["plain"], "text": "Record contains 12GYDCK3210EWZ0 for review."}
+{"labels": [{"end": 31, "entity_type": "GSTIN", "start": 16}], "tags": ["hinglish"], "text": "yaar mera gstin 33ZAMGN7728W3ZB hai, check karo."}
+{"labels": [{"end": 26, "entity_type": "GSTIN", "start": 11}], "tags": ["json"], "text": "{\"value\": \"04NNAFG6152JOZV\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 46, "entity_type": "GSTIN", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"35BRSFS2980U7ZR\"}\n```"}
+{"labels": [{"end": 31, "entity_type": "GSTIN", "start": 16}], "tags": ["plain"], "text": "Record contains 11KNQPL9716WYZP for review."}
+{"labels": [{"end": 31, "entity_type": "GSTIN", "start": 16}], "tags": ["hinglish"], "text": "yaar mera gstin 17MPKHA4777DLZI hai, check karo."}
+{"labels": [{"end": 26, "entity_type": "GSTIN", "start": 11}], "tags": ["json"], "text": "{\"value\": \"22MUQJL9227HRZM\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 27, "entity_type": "IFSC", "start": 16}], "tags": ["plain"], "text": "Record contains GQSX01GB1R6 for review."}
+{"labels": [{"end": 26, "entity_type": "IFSC", "start": 15}], "tags": ["hinglish"], "text": "yaar mera ifsc XVAE0PD7KK2 hai, check karo."}
+{"labels": [{"end": 22, "entity_type": "IFSC", "start": 11}], "tags": ["json"], "text": "{\"value\": \"BXSA0HHIEPK\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 42, "entity_type": "IFSC", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"NHUF072GPKU\"}\n```"}
+{"labels": [{"end": 27, "entity_type": "IFSC", "start": 16}], "tags": ["plain"], "text": "Record contains ANRF08DFYSL for review."}
+{"labels": [{"end": 26, "entity_type": "IFSC", "start": 15}], "tags": ["hinglish"], "text": "yaar mera ifsc KOOF018A34X hai, check karo."}
+{"labels": [{"end": 22, "entity_type": "IFSC", "start": 11}], "tags": ["json"], "text": "{\"value\": \"UEVO0F9NOQC\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 42, "entity_type": "IFSC", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"KTRT0YLHTHA\"}\n```"}
+{"labels": [{"end": 27, "entity_type": "IFSC", "start": 16}], "tags": ["plain"], "text": "Record contains SWZH0WSY70Q for review."}
+{"labels": [{"end": 26, "entity_type": "IFSC", "start": 15}], "tags": ["hinglish"], "text": "yaar mera ifsc GYEA0RMV6WU hai, check karo."}
+{"labels": [{"end": 22, "entity_type": "IFSC", "start": 11}], "tags": ["json"], "text": "{\"value\": \"YCNB0BMI2CI\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 42, "entity_type": "IFSC", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"APVS0F1FUZP\"}\n```"}
+{"labels": [{"end": 27, "entity_type": "IFSC", "start": 16}], "tags": ["plain"], "text": "Record contains XOIY0TA990Z for review."}
+{"labels": [{"end": 26, "entity_type": "IFSC", "start": 15}], "tags": ["hinglish"], "text": "yaar mera ifsc LKFH0ZFNOWD hai, check karo."}
+{"labels": [{"end": 22, "entity_type": "IFSC", "start": 11}], "tags": ["json"], "text": "{\"value\": \"IKOW0N08OL4\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 33, "entity_type": "UPI_ID", "start": 16}], "tags": ["plain"], "text": "Record contains nh_fj62uzn@airtel for review."}
+{"labels": [{"end": 31, "entity_type": "UPI_ID", "start": 17}], "tags": ["hinglish"], "text": "yaar mera upi_id ug3lviobm5@ibl hai, check karo."}
+{"labels": [{"end": 32, "entity_type": "UPI_ID", "start": 11}], "tags": ["json"], "text": "{\"value\": \"1qwdl2.ch5@okhdfcbank\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 40, "entity_type": "UPI_ID", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"a89lt@upi\"}\n```"}
+{"labels": [{"end": 31, "entity_type": "UPI_ID", "start": 16}], "tags": ["plain"], "text": "Record contains 7fhmidalr_l@sbi for review."}
+{"labels": [{"end": 32, "entity_type": "UPI_ID", "start": 17}], "tags": ["hinglish"], "text": "yaar mera upi_id cy-mzdxg.ll@ybl hai, check karo."}
+{"labels": [{"end": 25, "entity_type": "UPI_ID", "start": 11}], "tags": ["json"], "text": "{\"value\": \"8aiaaga@airtel\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 42, "entity_type": "UPI_ID", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"g6zc3as@ibl\"}\n```"}
+{"labels": [{"end": 31, "entity_type": "UPI_ID", "start": 16}], "tags": ["plain"], "text": "Record contains 6sue0xv-d3s@axl for review."}
+{"labels": [{"end": 31, "entity_type": "UPI_ID", "start": 17}], "tags": ["hinglish"], "text": "yaar mera upi_id lkweru6@okaxis hai, check karo."}
+{"labels": [{"end": 31, "entity_type": "UPI_ID", "start": 11}], "tags": ["json"], "text": "{\"value\": \"j74_e_i5k@okhdfcbank\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 41, "entity_type": "UPI_ID", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"fgtlxw@apl\"}\n```"}
+{"labels": [{"end": 33, "entity_type": "UPI_ID", "start": 16}], "tags": ["plain"], "text": "Record contains kjlf30ekc5@airtel for review."}
+{"labels": [{"end": 27, "entity_type": "UPI_ID", "start": 17}], "tags": ["hinglish"], "text": "yaar mera upi_id d.koi6@ybl hai, check karo."}
+{"labels": [{"end": 24, "entity_type": "UPI_ID", "start": 11}], "tags": ["json"], "text": "{\"value\": \"p_bd92m36@apl\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 29, "entity_type": "IN_MOBILE", "start": 16}], "tags": ["plain"], "text": "Record contains 0 91416 76880 for review."}
+{"labels": [{"end": 30, "entity_type": "IN_MOBILE", "start": 20}], "tags": ["hinglish"], "text": "yaar mera in_mobile 7893111120 hai, check karo."}
+{"labels": [{"end": 22, "entity_type": "IN_MOBILE", "start": 11}], "tags": ["json"], "text": "{\"value\": \"93559 78057\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 41, "entity_type": "IN_MOBILE", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"8833542423\"}\n```"}
+{"labels": [{"end": 26, "entity_type": "IN_MOBILE", "start": 16}], "tags": ["plain"], "text": "Record contains 6568928962 for review."}
+{"labels": [{"end": 34, "entity_type": "IN_MOBILE", "start": 20}], "tags": ["hinglish"], "text": "yaar mera in_mobile 91-64680-12338 hai, check karo."}
+{"labels": [{"end": 22, "entity_type": "IN_MOBILE", "start": 11}], "tags": ["json"], "text": "{\"value\": \"82979 69264\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 42, "entity_type": "IN_MOBILE", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"70472 15711\"}\n```"}
+{"labels": [{"end": 26, "entity_type": "IN_MOBILE", "start": 16}], "tags": ["plain"], "text": "Record contains 9257303032 for review."}
+{"labels": [{"end": 35, "entity_type": "IN_MOBILE", "start": 20}], "tags": ["hinglish"], "text": "yaar mera in_mobile +91 61180 69988 hai, check karo."}
+{"labels": [{"end": 24, "entity_type": "IN_MOBILE", "start": 11}], "tags": ["json"], "text": "{\"value\": \"0 63814 29553\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 41, "entity_type": "IN_MOBILE", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"7948781937\"}\n```"}
+{"labels": [{"end": 31, "entity_type": "IN_MOBILE", "start": 16}], "tags": ["plain"], "text": "Record contains +91 74608 95074 for review."}
+{"labels": [{"end": 35, "entity_type": "IN_MOBILE", "start": 20}], "tags": ["hinglish"], "text": "yaar mera in_mobile +91 96752 22181 hai, check karo."}
+{"labels": [{"end": 22, "entity_type": "IN_MOBILE", "start": 11}], "tags": ["json"], "text": "{\"value\": \"72289 17483\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 43, "entity_type": "EMAIL", "start": 16}], "tags": ["plain"], "text": "Record contains contact998@mail.example.net for review."}
+{"labels": [{"end": 35, "entity_type": "EMAIL", "start": 16}], "tags": ["hinglish"], "text": "yaar mera email team206@example.com hai, check karo."}
+{"labels": [{"end": 36, "entity_type": "EMAIL", "start": 11}], "tags": ["json"], "text": "{\"value\": \"first.last721@example.org\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 48, "entity_type": "EMAIL", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"user707@sample.in\"}\n```"}
+{"labels": [{"end": 46, "entity_type": "EMAIL", "start": 16}], "tags": ["plain"], "text": "Record contains first.last857@mail.example.net for review."}
+{"labels": [{"end": 35, "entity_type": "EMAIL", "start": 16}], "tags": ["hinglish"], "text": "yaar mera email team334@example.com hai, check karo."}
+{"labels": [{"end": 35, "entity_type": "EMAIL", "start": 11}], "tags": ["json"], "text": "{\"value\": \"team378@mail.example.net\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 53, "entity_type": "EMAIL", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"dev+tag683@example.com\"}\n```"}
+{"labels": [{"end": 46, "entity_type": "EMAIL", "start": 16}], "tags": ["plain"], "text": "Record contains first.last406@mail.example.net for review."}
+{"labels": [{"end": 36, "entity_type": "EMAIL", "start": 16}], "tags": ["hinglish"], "text": "yaar mera email dev+tag243@sample.in hai, check karo."}
+{"labels": [{"end": 33, "entity_type": "EMAIL", "start": 11}], "tags": ["json"], "text": "{\"value\": \"dev+tag324@example.org\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 58, "entity_type": "EMAIL", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"contact131@mail.example.net\"}\n```"}
+{"labels": [{"end": 38, "entity_type": "EMAIL", "start": 16}], "tags": ["plain"], "text": "Record contains dev+tag690@example.com for review."}
+{"labels": [{"end": 40, "entity_type": "EMAIL", "start": 16}], "tags": ["hinglish"], "text": "yaar mera email user997@mail.example.net hai, check karo."}
+{"labels": [{"end": 36, "entity_type": "EMAIL", "start": 11}], "tags": ["json"], "text": "{\"value\": \"first.last555@example.org\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 36, "entity_type": "AWS_ACCESS_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains ASIAFAKEKEY000000000 for review."}
+{"labels": [{"end": 45, "entity_type": "AWS_ACCESS_KEY", "start": 25}], "tags": ["hinglish"], "text": "yaar mera aws_access_key ANVAFAKEKEY000000000 hai, check karo."}
+{"labels": [{"end": 31, "entity_type": "AWS_ACCESS_KEY", "start": 11}], "tags": ["json"], "text": "{\"value\": \"ANVAFAKEKEY000000000\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 51, "entity_type": "AWS_ACCESS_KEY", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"AKIAFAKEKEY000000000\"}\n```"}
+{"labels": [{"end": 36, "entity_type": "AWS_ACCESS_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains ASIAFAKEKEY000000000 for review."}
+{"labels": [{"end": 45, "entity_type": "AWS_ACCESS_KEY", "start": 25}], "tags": ["hinglish"], "text": "yaar mera aws_access_key ANPAFAKEKEY000000000 hai, check karo."}
+{"labels": [{"end": 31, "entity_type": "AWS_ACCESS_KEY", "start": 11}], "tags": ["json"], "text": "{\"value\": \"AGPAFAKEKEY000000000\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 51, "entity_type": "AWS_ACCESS_KEY", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"ASIAFAKEKEY000000000\"}\n```"}
+{"labels": [{"end": 36, "entity_type": "AWS_ACCESS_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains ASIAFAKEKEY000000000 for review."}
+{"labels": [{"end": 45, "entity_type": "AWS_ACCESS_KEY", "start": 25}], "tags": ["hinglish"], "text": "yaar mera aws_access_key ANVAFAKEKEY000000000 hai, check karo."}
+{"labels": [{"end": 31, "entity_type": "AWS_ACCESS_KEY", "start": 11}], "tags": ["json"], "text": "{\"value\": \"AIDAFAKEKEY000000000\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 51, "entity_type": "AWS_ACCESS_KEY", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"AKIAFAKEKEY000000000\"}\n```"}
+{"labels": [{"end": 36, "entity_type": "AWS_ACCESS_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains AIDAFAKEKEY000000000 for review."}
+{"labels": [{"end": 45, "entity_type": "AWS_ACCESS_KEY", "start": 25}], "tags": ["hinglish"], "text": "yaar mera aws_access_key AKIAFAKEKEY000000000 hai, check karo."}
+{"labels": [{"end": 31, "entity_type": "AWS_ACCESS_KEY", "start": 11}], "tags": ["json"], "text": "{\"value\": \"AROAFAKEKEY000000000\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 64, "entity_type": "AWS_SECRET_KEY", "start": 24}], "tags": ["plain"], "text": "aws_secret_access_key = Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/"}
+{"labels": [{"end": 72, "entity_type": "AWS_SECRET_KEY", "start": 32}], "tags": ["hinglish"], "text": "yaar mera aws_secret_access_key Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/ hai, isko hata do."}
+{"labels": [{"end": 67, "entity_type": "AWS_SECRET_KEY", "start": 27}], "tags": ["json"], "text": "{\"aws_secret_access_key\": \"Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 75, "entity_type": "AWS_SECRET_KEY", "start": 35}], "tags": ["code"], "text": "```python\naws_secret_access_key = \"Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/\"\n```"}
+{"labels": [{"end": 64, "entity_type": "AWS_SECRET_KEY", "start": 24}], "tags": ["plain"], "text": "aws_secret_access_key = Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/"}
+{"labels": [{"end": 72, "entity_type": "AWS_SECRET_KEY", "start": 32}], "tags": ["hinglish"], "text": "yaar mera aws_secret_access_key Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/ hai, isko hata do."}
+{"labels": [{"end": 67, "entity_type": "AWS_SECRET_KEY", "start": 27}], "tags": ["json"], "text": "{\"aws_secret_access_key\": \"Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 75, "entity_type": "AWS_SECRET_KEY", "start": 35}], "tags": ["code"], "text": "```python\naws_secret_access_key = \"Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/\"\n```"}
+{"labels": [{"end": 64, "entity_type": "AWS_SECRET_KEY", "start": 24}], "tags": ["plain"], "text": "aws_secret_access_key = Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/"}
+{"labels": [{"end": 72, "entity_type": "AWS_SECRET_KEY", "start": 32}], "tags": ["hinglish"], "text": "yaar mera aws_secret_access_key Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/ hai, isko hata do."}
+{"labels": [{"end": 67, "entity_type": "AWS_SECRET_KEY", "start": 27}], "tags": ["json"], "text": "{\"aws_secret_access_key\": \"Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 75, "entity_type": "AWS_SECRET_KEY", "start": 35}], "tags": ["code"], "text": "```python\naws_secret_access_key = \"Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/\"\n```"}
+{"labels": [{"end": 64, "entity_type": "AWS_SECRET_KEY", "start": 24}], "tags": ["plain"], "text": "aws_secret_access_key = Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/"}
+{"labels": [{"end": 72, "entity_type": "AWS_SECRET_KEY", "start": 32}], "tags": ["hinglish"], "text": "yaar mera aws_secret_access_key Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/ hai, isko hata do."}
+{"labels": [{"end": 67, "entity_type": "AWS_SECRET_KEY", "start": 27}], "tags": ["json"], "text": "{\"aws_secret_access_key\": \"Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/Ab0/\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 56, "entity_type": "GITHUB_TOKEN", "start": 16}], "tags": ["plain"], "text": "Record contains gho_0123456789abcdef0123456789ABCDEFghij for review."}
+{"labels": [{"end": 63, "entity_type": "GITHUB_TOKEN", "start": 23}], "tags": ["hinglish"], "text": "yaar mera github_token ghs_0123456789abcdef0123456789ABCDEFghij hai, check karo."}
+{"labels": [{"end": 51, "entity_type": "GITHUB_TOKEN", "start": 11}], "tags": ["json"], "text": "{\"value\": \"ghs_0123456789abcdef0123456789ABCDEFghij\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 124, "entity_type": "GITHUB_TOKEN", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"github_pat_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\"}\n```"}
+{"labels": [{"end": 56, "entity_type": "GITHUB_TOKEN", "start": 16}], "tags": ["plain"], "text": "Record contains ghu_0123456789abcdef0123456789ABCDEFghij for review."}
+{"labels": [{"end": 63, "entity_type": "GITHUB_TOKEN", "start": 23}], "tags": ["hinglish"], "text": "yaar mera github_token ghp_0123456789abcdef0123456789ABCDEFghij hai, check karo."}
+{"labels": [{"end": 104, "entity_type": "GITHUB_TOKEN", "start": 11}], "tags": ["json"], "text": "{\"value\": \"github_pat_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 124, "entity_type": "GITHUB_TOKEN", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"github_pat_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\"}\n```"}
+{"labels": [{"end": 109, "entity_type": "GITHUB_TOKEN", "start": 16}], "tags": ["plain"], "text": "Record contains github_pat_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA for review."}
+{"labels": [{"end": 116, "entity_type": "GITHUB_TOKEN", "start": 23}], "tags": ["hinglish"], "text": "yaar mera github_token github_pat_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA hai, check karo."}
+{"labels": [{"end": 51, "entity_type": "GITHUB_TOKEN", "start": 11}], "tags": ["json"], "text": "{\"value\": \"ghr_0123456789abcdef0123456789ABCDEFghij\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 71, "entity_type": "GITHUB_TOKEN", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"ghp_0123456789abcdef0123456789ABCDEFghij\"}\n```"}
+{"labels": [{"end": 56, "entity_type": "GITHUB_TOKEN", "start": 16}], "tags": ["plain"], "text": "Record contains gho_0123456789abcdef0123456789ABCDEFghij for review."}
+{"labels": [{"end": 63, "entity_type": "GITHUB_TOKEN", "start": 23}], "tags": ["hinglish"], "text": "yaar mera github_token ghu_0123456789abcdef0123456789ABCDEFghij hai, check karo."}
+{"labels": [{"end": 104, "entity_type": "GITHUB_TOKEN", "start": 11}], "tags": ["json"], "text": "{\"value\": \"github_pat_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 54, "entity_type": "OPENAI_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains sk-proj-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5 for review."}
+{"labels": [{"end": 54, "entity_type": "OPENAI_KEY", "start": 21}], "tags": ["hinglish"], "text": "yaar mera openai_key sk-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5 hai, check karo."}
+{"labels": [{"end": 49, "entity_type": "OPENAI_KEY", "start": 11}], "tags": ["json"], "text": "{\"value\": \"sk-proj-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 64, "entity_type": "OPENAI_KEY", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"sk-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5\"}\n```"}
+{"labels": [{"end": 54, "entity_type": "OPENAI_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains sk-proj-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5 for review."}
+{"labels": [{"end": 59, "entity_type": "OPENAI_KEY", "start": 21}], "tags": ["hinglish"], "text": "yaar mera openai_key sk-proj-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5 hai, check karo."}
+{"labels": [{"end": 44, "entity_type": "OPENAI_KEY", "start": 11}], "tags": ["json"], "text": "{\"value\": \"sk-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 64, "entity_type": "OPENAI_KEY", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"sk-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5\"}\n```"}
+{"labels": [{"end": 49, "entity_type": "OPENAI_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains sk-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5 for review."}
+{"labels": [{"end": 59, "entity_type": "OPENAI_KEY", "start": 21}], "tags": ["hinglish"], "text": "yaar mera openai_key sk-proj-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5 hai, check karo."}
+{"labels": [{"end": 44, "entity_type": "OPENAI_KEY", "start": 11}], "tags": ["json"], "text": "{\"value\": \"sk-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 64, "entity_type": "OPENAI_KEY", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"sk-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5\"}\n```"}
+{"labels": [{"end": 54, "entity_type": "OPENAI_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains sk-proj-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5 for review."}
+{"labels": [{"end": 59, "entity_type": "OPENAI_KEY", "start": 21}], "tags": ["hinglish"], "text": "yaar mera openai_key sk-proj-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5 hai, check karo."}
+{"labels": [{"end": 44, "entity_type": "OPENAI_KEY", "start": 11}], "tags": ["json"], "text": "{\"value\": \"sk-A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 53, "entity_type": "ANTHROPIC_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2 for review."}
+{"labels": [{"end": 61, "entity_type": "ANTHROPIC_KEY", "start": 24}], "tags": ["hinglish"], "text": "yaar mera anthropic_key sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2 hai, check karo."}
+{"labels": [{"end": 48, "entity_type": "ANTHROPIC_KEY", "start": 11}], "tags": ["json"], "text": "{\"value\": \"sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 68, "entity_type": "ANTHROPIC_KEY", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2\"}\n```"}
+{"labels": [{"end": 53, "entity_type": "ANTHROPIC_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2 for review."}
+{"labels": [{"end": 61, "entity_type": "ANTHROPIC_KEY", "start": 24}], "tags": ["hinglish"], "text": "yaar mera anthropic_key sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2 hai, check karo."}
+{"labels": [{"end": 48, "entity_type": "ANTHROPIC_KEY", "start": 11}], "tags": ["json"], "text": "{\"value\": \"sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 68, "entity_type": "ANTHROPIC_KEY", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2\"}\n```"}
+{"labels": [{"end": 53, "entity_type": "ANTHROPIC_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2 for review."}
+{"labels": [{"end": 61, "entity_type": "ANTHROPIC_KEY", "start": 24}], "tags": ["hinglish"], "text": "yaar mera anthropic_key sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2 hai, check karo."}
+{"labels": [{"end": 48, "entity_type": "ANTHROPIC_KEY", "start": 11}], "tags": ["json"], "text": "{\"value\": \"sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 68, "entity_type": "ANTHROPIC_KEY", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2\"}\n```"}
+{"labels": [{"end": 53, "entity_type": "ANTHROPIC_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2 for review."}
+{"labels": [{"end": 61, "entity_type": "ANTHROPIC_KEY", "start": 24}], "tags": ["hinglish"], "text": "yaar mera anthropic_key sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2 hai, check karo."}
+{"labels": [{"end": 48, "entity_type": "ANTHROPIC_KEY", "start": 11}], "tags": ["json"], "text": "{\"value\": \"sk-ant-Aa1Bb2Cc3Dd4Aa1Bb2Cc3Dd4Aa1Bb2\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 104, "entity_type": "JWT", "start": 16}], "tags": ["plain"], "text": "Record contains eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMjU2OSIsImlhdCI6MTU0MzY4NDc2fQ.c2ln for review."}
+{"labels": [{"end": 102, "entity_type": "JWT", "start": 14}], "tags": ["hinglish"], "text": "yaar mera jwt eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyODAxOSIsImlhdCI6MzQ5MTM5NDg1fQ.c2ln hai, check karo."}
+{"labels": [{"end": 99, "entity_type": "JWT", "start": 11}], "tags": ["json"], "text": "{\"value\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyOTE2NiIsImlhdCI6NTcyMjQ4Njg4fQ.c2ln\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 119, "entity_type": "JWT", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyNzI2OCIsImlhdCI6MzAyMjE5NTM1fQ.c2ln\"}\n```"}
+{"labels": [{"end": 105, "entity_type": "JWT", "start": 16}], "tags": ["plain"], "text": "Record contains eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyOTkxMCIsImlhdCI6MTE5NjgwNzYzN30.c2ln for review."}
+{"labels": [{"end": 102, "entity_type": "JWT", "start": 14}], "tags": ["hinglish"], "text": "yaar mera jwt eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyNDgxMiIsImlhdCI6Nzg2MDMwMDAyfQ.c2ln hai, check karo."}
+{"labels": [{"end": 97, "entity_type": "JWT", "start": 11}], "tags": ["json"], "text": "{\"value\": \"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyOTQ5OCIsImlhdCI6OTgzNjUxODR9.c2ln\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 119, "entity_type": "JWT", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyOTI1NCIsImlhdCI6NTM3MDgzOTI0fQ.c2ln\"}\n```"}
+{"labels": [{"end": 104, "entity_type": "JWT", "start": 16}], "tags": ["plain"], "text": "Record contains eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMzUwOCIsImlhdCI6NDQzODEwMzM5fQ.c2ln for review."}
+{"labels": [{"end": 102, "entity_type": "JWT", "start": 14}], "tags": ["hinglish"], "text": "yaar mera jwt eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyOTQxMiIsImlhdCI6ODU2NjEzMDg2fQ.c2ln hai, check karo."}
+{"labels": [{"end": 99, "entity_type": "JWT", "start": 11}], "tags": ["json"], "text": "{\"value\": \"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyNjgxNiIsImlhdCI6MTcxNzUxMzc0fQ.c2ln\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 120, "entity_type": "JWT", "start": 31}], "tags": ["code"], "text": "```python\npayload = {\"value\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMjA0NCIsImlhdCI6MTA4MjgzNjc0Nn0.c2ln\"}\n```"}
+{"labels": [{"end": 105, "entity_type": "JWT", "start": 16}], "tags": ["plain"], "text": "Record contains eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMzU4OCIsImlhdCI6MTAwMDMzOTI5Mn0.c2ln for review."}
+{"labels": [{"end": 102, "entity_type": "JWT", "start": 14}], "tags": ["hinglish"], "text": "yaar mera jwt eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyOTI0NSIsImlhdCI6MjkzNTk1NDgzfQ.c2ln hai, check karo."}
+{"labels": [{"end": 99, "entity_type": "JWT", "start": 11}], "tags": ["json"], "text": "{\"value\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyNDY3OCIsImlhdCI6NTMzNDgxMDUyfQ.c2ln\", \"note\": \"synthetic\"}"}
+{"labels": [{"end": 127, "entity_type": "PEM_PRIVATE_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains -----BEGIN RSA PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END RSA PRIVATE KEY----- for review."}
+{"labels": [{"end": 149, "entity_type": "PEM_PRIVATE_KEY", "start": 26}], "tags": ["hinglish"], "text": "yaar mera pem_private_key -----BEGIN ENCRYPTED PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END ENCRYPTED PRIVATE KEY----- hai, check karo."}
+{"labels": [{"end": 117, "entity_type": "PEM_PRIVATE_KEY", "start": 8}], "tags": ["code"], "text": "```text\n-----BEGIN EC PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END EC PRIVATE KEY-----\n```"}
+{"labels": [{"end": 125, "entity_type": "PEM_PRIVATE_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains -----BEGIN EC PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END EC PRIVATE KEY----- for review."}
+{"labels": [{"end": 149, "entity_type": "PEM_PRIVATE_KEY", "start": 26}], "tags": ["hinglish"], "text": "yaar mera pem_private_key -----BEGIN ENCRYPTED PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END ENCRYPTED PRIVATE KEY----- hai, check karo."}
+{"labels": [{"end": 119, "entity_type": "PEM_PRIVATE_KEY", "start": 8}], "tags": ["code"], "text": "```text\n-----BEGIN DSA PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END DSA PRIVATE KEY-----\n```"}
+{"labels": [{"end": 127, "entity_type": "PEM_PRIVATE_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains -----BEGIN RSA PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END RSA PRIVATE KEY----- for review."}
+{"labels": [{"end": 137, "entity_type": "PEM_PRIVATE_KEY", "start": 26}], "tags": ["hinglish"], "text": "yaar mera pem_private_key -----BEGIN DSA PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END DSA PRIVATE KEY----- hai, check karo."}
+{"labels": [{"end": 131, "entity_type": "PEM_PRIVATE_KEY", "start": 8}], "tags": ["code"], "text": "```text\n-----BEGIN ENCRYPTED PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END ENCRYPTED PRIVATE KEY-----\n```"}
+{"labels": [{"end": 127, "entity_type": "PEM_PRIVATE_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains -----BEGIN DSA PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END DSA PRIVATE KEY----- for review."}
+{"labels": [{"end": 135, "entity_type": "PEM_PRIVATE_KEY", "start": 26}], "tags": ["hinglish"], "text": "yaar mera pem_private_key -----BEGIN EC PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END EC PRIVATE KEY----- hai, check karo."}
+{"labels": [{"end": 119, "entity_type": "PEM_PRIVATE_KEY", "start": 8}], "tags": ["code"], "text": "```text\n-----BEGIN RSA PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END RSA PRIVATE KEY-----\n```"}
+{"labels": [{"end": 127, "entity_type": "PEM_PRIVATE_KEY", "start": 16}], "tags": ["plain"], "text": "Record contains -----BEGIN DSA PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END DSA PRIVATE KEY----- for review."}
+{"labels": [{"end": 129, "entity_type": "PEM_PRIVATE_KEY", "start": 26}], "tags": ["hinglish"], "text": "yaar mera pem_private_key -----BEGIN PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END PRIVATE KEY----- hai, check karo."}
+{"labels": [{"end": 111, "entity_type": "PEM_PRIVATE_KEY", "start": 8}], "tags": ["code"], "text": "```text\n-----BEGIN PRIVATE KEY-----\nMIIEfakefakefakefakefake\nZmFrZWZha2VibG9ja2JvZHk=\n-----END PRIVATE KEY-----\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference 424251738136 was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference 492227068978 valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"657805061002\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = '461189228997'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference 773362352023 was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference 551901107162 valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"95214443609909\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = 'ABCDE1234F'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference ABCPE1234 was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference ABCPE12345F valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"XABCPE1234FY\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = 'abcde1234f'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference ABCPE1234FF was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference 03MTPBG4824QUZX valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"39ICMJR6516ZRZF\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = '98KDUBU5404REZD'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference 03mtpbg4824quzw was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference 03MTPBG4824QUZ valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"X03MTPBG4824QUZWY\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = 'HDFC1001234'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference HDF0001234 was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference hdfc0001234 valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"HDFC000123\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = 'XHDFC0001234Y'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference name@gmail was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference name@randombank valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"name@okaxis-bank\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = 'plainhandle'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference user@unknown..example was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference user@@okaxis valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"5876543210\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = '987654321'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference 98765432101 was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference 12349876543210 valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"2024-06-11T14:35:22Z\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = '1700000000000'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference 20260611143522 was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference 2024-06-11 14:35:22 valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"not-an-email\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = 'name@host.c'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference name@example was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference user@@example.com valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"@example.com\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = 'AKIBFAKEKEY000000000'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference AKIAFAKEKEY00000000 was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference akiaFAKEKEY000000000 valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"XAIDAFAKEKEY000000000Y\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = 'AKIAFAKEKEY0000000000'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5A1b2C3d4E5 was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference 4RxV6niLQaII42gg0XsevzPzjdr50yO3DWHxelp valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"HvPfpSExrQ5nXq2yjrnVgQAtOlQN1Zi0bWV2t1naL\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = 'a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference ghp_tIrl3DiAkzLmGkKWdgkgKFYWcQMGgfE6JLl was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference ghx_kdH8YbvPaMFZEROQDel0vFiAPEHpL5nGJTnX valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"github_pat_RWgGFAMN5UcsprgRvPawguiAZdGZe2XMu1Jm4BqWO9hxD7c171Pcu3E7sZgIdMd0vKZSJtjbkW6te9sdc\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = 'Xghr_0123456789abcdef0123456789ABCDEFghijY'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference sk-learn was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference sk-short valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"sk-tRpHJHw4hc56V297yQw\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = 'sk-proj-5soHiHVgLUhVZ3'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference sk-ant-short was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference sk-ant-wPMULI72p1nCtMI0pOL valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"sk-ant-\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = 'eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyMzA0OSIsImlhdCI6NzcwNzE5OTE3fQ'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference eyJhbGciOiAiSFMyNTYi.eyJzdWIiOiJ4In0.c2ln was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIn0 valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"<TJ_PEM_PRIVATE_KEY>\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = '-----BEGIN NOT A KEY-----'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference ORD-2024-000123 was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference INV/2025/99381 valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"TXN_2026_0000456789\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = '550e8400-e29b-41d4-a716-446655440000'\n```"}
+{"labels": [], "tags": ["near_miss", "plain"], "text": "Reference a1b2c3d was rejected during validation."}
+{"labels": [], "tags": ["near_miss", "hinglish"], "text": "yaar yeh reference a1b2c3d4e5f6 valid nahi hai, isko ignore karo."}
+{"labels": [], "tags": ["near_miss", "json"], "text": "{\"reference\": \"9f8e7d6c5b4a39281706f5e4d3c2b1a09f8e7d6c5\", \"note\": \"rejected\"}"}
+{"labels": [], "tags": ["near_miss", "code"], "text": "```text\nreference = 'REF/2026/06/11/0007'\n```"}
